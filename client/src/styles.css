@@ -13,6 +13,17 @@ body {
   background: #f5f7f2;
 }
 
+a {
+  color: #315c3b;
+}
+
+.landing-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 92% 10%, rgb(204 226 196 / 65%), transparent 34rem),
+    #f5f7f2;
+}
+
 .eyebrow {
   color: #47764e;
   font-size: 0.8rem;
@@ -21,10 +32,144 @@ body {
   text-transform: uppercase;
 }
 
-.status-card {
-  max-width: 34rem;
+.landing-card,
+.auth-card,
+.panel-card {
   border: 1px solid #dfe7dc;
-  border-radius: 0.75rem;
+  border-radius: 0.85rem;
   background: #fff;
-  box-shadow: 0 0.5rem 1.5rem rgb(32 51 40 / 6%);
+  box-shadow: 0 0.5rem 1.5rem rgb(32 51 40 / 5%);
+}
+
+.landing-card {
+  border-color: #d3e2cf;
+}
+
+.landing-card li + li {
+  margin-top: 0.7rem;
+}
+
+.auth-page {
+  min-height: 100vh;
+  background: radial-gradient(ellipse at 10% 10%, #e4efdf, transparent 34rem), #f5f7f2;
+}
+
+.auth-card {
+  max-width: 30rem;
+}
+
+.brand-link {
+  color: #315c3b;
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  text-decoration: none;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.app-header {
+  border-bottom: 1px solid #dfe7dc;
+  background: rgb(255 255 255 / 90%);
+}
+
+.role-pill,
+.status-pill,
+.product-category {
+  display: inline-block;
+  border-radius: 999px;
+  background: #edf4e9;
+  color: #315c3b;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  text-transform: capitalize;
+}
+
+.dashboard-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  border-bottom: 1px solid #dfe7dc;
+}
+
+.dashboard-tab {
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: transparent;
+  color: #59665d;
+  font-weight: 600;
+  padding: 0.75rem 1rem;
+}
+
+.dashboard-tab:hover,
+.dashboard-tab.active {
+  border-bottom-color: #47764e;
+  color: #244c32;
+}
+
+.farm-crops {
+  border-top: 1px solid #edf0eb;
+  padding-top: 1rem;
+}
+
+.crop-row,
+.admin-order-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  border-bottom: 1px solid #edf0eb;
+  padding: 0.5rem 0;
+}
+
+.crop-row:last-of-type,
+.admin-order-row:last-of-type {
+  border-bottom: 0;
+}
+
+.crop-row .form-select {
+  width: auto;
+  min-width: 7.5rem;
+}
+
+.quantity-input {
+  width: 4.5rem;
+}
+
+.order-status-select {
+  max-width: 9.5rem;
+}
+
+.order-items {
+  color: #59665d;
+  font-size: 0.9rem;
+  padding-left: 1.25rem;
+}
+
+.weather-search {
+  max-width: 48rem;
+}
+
+.weather-search .form-control {
+  flex: 1 1 14rem;
+}
+
+.weather-card {
+  max-width: 48rem;
+  background: linear-gradient(135deg, #fff, #f3f8f0);
+}
+
+.weather-metric {
+  border-left: 2px solid #cfe0ca;
+  padding-left: 0.75rem;
+}
+
+@media (max-width: 575.98px) {
+  .crop-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
 }

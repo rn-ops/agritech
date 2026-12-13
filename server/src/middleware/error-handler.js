@@ -1,9 +1,17 @@
 export function errorHandler(error, _request, response, _next) {
-  console.error(error);
-  response.status(error.status || 500).json({
+  const status =
+    error.code === 11000
+      ? 409
+      : error.status ||
+        (error.name === "ValidationError" || error.name === "CastError" ? 400 : 500);
+  if (status >= 500) {
+    console.error(error);
+  }
+  const message = status >= 500 ? "Internal server error" : error.message;
+  response.status(status).json({
     success: false,
     error: {
-      message: error.status ? error.message : "Internal server error",
+      message,
     },
   });
 }

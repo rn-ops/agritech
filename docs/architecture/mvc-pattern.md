@@ -17,4 +17,4 @@ The backend follows MVC with a service layer. React is the user-facing view laye
 
 Controllers should remain thin: they handle HTTP concerns, while reusable business logic and authorization-sensitive rules belong in services. Models should define persistence structure and database-level constraints, not orchestrate HTTP responses.
 
-The initial Express starter demonstrates this separation with the health route, controller, and service. Feature modules should follow the same pattern as they are implemented.
+The health, auth, farm/crop, product, order, weather, and admin API modules follow this separation.
