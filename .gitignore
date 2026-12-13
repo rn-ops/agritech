@@ -17,6 +17,10 @@ npm-debug.log*
 # Test coverage
 coverage/
 
+# Workspace build output
+client/dist/
+server/dist/
+
 # OS files
 .DS_Store
 Thumbs.db
